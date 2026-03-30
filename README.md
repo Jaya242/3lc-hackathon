@@ -3,7 +3,7 @@
 ## Team Information
 - **Team Name:** Numero Uno
 - **Member:** Jaya Arora
-- **Email:** jayaarora2402@gmail.com
+- **Email:** jayaarora242@gmail.com
 - **Competition:** 3LC x MNNIT AI Hackathon — Data-Centric AI Challenge
 
 ---
